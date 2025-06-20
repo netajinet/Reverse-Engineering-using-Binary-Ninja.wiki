@@ -1,5 +1,5 @@
 
-approach those tasks in Binary Ninja:
+# Approach:
 
 1. Checking if a binary is Encrypted or Obfuscated
 There isn't a direct "Is Encrypted?" or "Is Obfuscated?" button. Instead, you look for indicators and patterns. Binary Ninja's analysis helps, but you'll often rely on:
